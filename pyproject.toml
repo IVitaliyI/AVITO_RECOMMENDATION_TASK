@@ -1,0 +1,19 @@
+[project]
+name = "avito"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "catboost>=1.2.8",
+    "fastparquet>=2024.11.0",
+    "lightgbm>=4.6.0",
+    "matplotlib>=3.10.6",
+    "natasha>=1.6.0",
+    "numpy>=2.3.3",
+    "pandas>=2.3.2",
+    "pyarrow>=21.0.0",
+    "scikit-learn>=1.7.2",
+    "sentence-transformers>=5.1.0",
+    "transformers>=4.56.2",
+]
